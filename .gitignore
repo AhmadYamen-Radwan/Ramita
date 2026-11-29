@@ -1,0 +1,13 @@
+# .gitignore example
+# Sensitive configuration files
+wp-config.php
+.env
+
+# Uploads and cache
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/backups/
+
+# System and log files
+.DS_Store
+*.log

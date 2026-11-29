@@ -1,0 +1,13 @@
+				@font-face {
+					font-family: 'helvetica';
+					src: url('/wp-content/uploads/useanyfont/5455Helvetica.woff2') format('woff2'),
+						url('/wp-content/uploads/useanyfont/5455Helvetica.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.helvetica{font-family: 'helvetica' !important;}
+
+						h1, h2, h3, h4, h5, h6, .entry-title, body.single-post .entry-title, body.page .entry-title, body.category .entry-title, .widget-title, .site-title, .site-description, body, p, blockquote, li, a, strong, b, em, .menu-footeruseful-container li a, .menu-footeruseful-container li span, #menu-footeruseful li a, #menu-footeruseful li span, .menu-main-container li a, .menu-main-container li span, #menu-main li a, #menu-main li span{
+					font-family: 'helvetica' !important;
+				}
+		

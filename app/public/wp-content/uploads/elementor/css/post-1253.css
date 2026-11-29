@@ -1,0 +1,320 @@
+.elementor-1253 .elementor-element.elementor-element-7b9afd0{--display:flex;}.elementor-1253 .elementor-element.elementor-element-2bdf769{--display:flex;}.elementor-1253 .elementor-element.elementor-element-925884d{--display:grid;--e-con-grid-template-columns:repeat(3, 1fr);--e-con-grid-template-rows:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-1253 .elementor-element.elementor-element-380b6a3{--display:flex;border-style:solid;--border-style:solid;border-width:3px 3px 3px 3px;--border-top-width:3px;--border-right-width:3px;--border-bottom-width:3px;--border-left-width:3px;border-color:#61D5EC;--border-color:#61D5EC;--border-radius:48px 48px 48px 48px;box-shadow:0px 0px 18px 0px #000000;}.elementor-1253 .elementor-element.elementor-element-380b6a3:hover{box-shadow:0px 0px 18px 0px #61D5EC;}.elementor-1253 .elementor-element.elementor-element-0ab1003.elementor-element{--align-self:center;}.elementor-1253 .elementor-element.elementor-element-550270e{--display:flex;border-style:solid;--border-style:solid;border-width:3px 3px 3px 3px;--border-top-width:3px;--border-right-width:3px;--border-bottom-width:3px;--border-left-width:3px;border-color:#61D5EC;--border-color:#61D5EC;--border-radius:48px 48px 48px 48px;box-shadow:0px 0px 18px 0px #000000;}.elementor-1253 .elementor-element.elementor-element-550270e:hover{box-shadow:0px 0px 18px 0px #61D5EC;}.elementor-1253 .elementor-element.elementor-element-6992fdb.elementor-element{--align-self:center;}.elementor-1253 .elementor-element.elementor-element-919eabc{--display:flex;border-style:solid;--border-style:solid;border-width:3px 3px 3px 3px;--border-top-width:3px;--border-right-width:3px;--border-bottom-width:3px;--border-left-width:3px;border-color:#61D5EC;--border-color:#61D5EC;--border-radius:48px 48px 48px 48px;box-shadow:0px 0px 18px 0px #000000;}.elementor-1253 .elementor-element.elementor-element-919eabc:hover{box-shadow:0px 0px 18px 0px #61D5EC;}.elementor-1253 .elementor-element.elementor-element-e73e448.elementor-element{--align-self:center;}.elementor-1253 .elementor-element.elementor-element-8bdf1c1{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--margin-top:20px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;}.elementor-1253 .elementor-element.elementor-element-cbe3b34{--display:flex;}.elementor-1253 .elementor-element.elementor-element-fc1ea7f{--display:flex;--margin-top:-25px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-weight:var( --e-global-typography-text-font-weight );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-1253 .elementor-element.elementor-element-1ec205d.elementor-element{--align-self:flex-start;}.elementor-1253 .elementor-element.elementor-element-b4a2bf6{margin:-40px 0px calc(var(--kit-widget-spacing, 0px) + 0px) 0px;}.elementor-1253 .elementor-element.elementor-element-2779ab3{--display:flex;}:root{--page-title-display:none;}@media(max-width:1024px){.elementor-1253 .elementor-element.elementor-element-925884d{--grid-auto-flow:row;}}@media(max-width:767px){.elementor-1253 .elementor-element.elementor-element-925884d{--e-con-grid-template-columns:repeat(1, 1fr);--grid-auto-flow:row;}.elementor-1253 .elementor-element.elementor-element-8bdf1c1{--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}}/* Start custom CSS for html, class: .elementor-element-0ab1003 */.contact-method {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  background: transparent;
+  border-radius: 28px;
+
+  transition: box-shadow 0.25s ease;
+}
+
+.contact-method:hover {
+  box-shadow: 0 8px 24px rgba(97, 213, 236, 0.18);
+}
+
+.contact-method__icon {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(97, 213, 236, 0.15);
+}
+
+.contact-method__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.contact-method__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0 0 0.5rem;
+}
+
+.contact-method__value {
+  font-size: 0.95rem;
+  color: #555555;
+  margin: 0;
+  line-height: 1.5;
+}/* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-2bdf769 */.contact-email,
+.contact-phone,
+.contact-location {
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 10px rgba(97, 213, 236, 0.08);
+  border: 1px solid rgba(97, 213, 236, 0.25);
+  
+  margin: 0 auto 1rem;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-email:hover,
+.contact-phone:hover,
+.contact-location:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(97, 213, 236, 0.28);
+}
+
+/* Icon inside the circle */
+.contact-email svg,
+.contact-phone svg,
+.contact-location svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+/* Mobile — slightly smaller */
+@media (max-width: 767px) {
+  .contact-email,
+  .contact-phone,
+  .contact-location {
+    width: 52px;
+    height: 52px;
+  }
+
+  .contact-email svg,
+  .contact-phone svg,
+  .contact-location svg {
+    width: 20px;
+    height: 20px;
+  }
+}/* End custom CSS */
+/* Start custom CSS for container, class: .elementor-element-8bdf1c1 *//* =========================================
+   RAMITA CONTACT PAGE — SAFE VERSION
+   ========================================= */
+
+/* Outer wrapper — soft card */
+.contact-wrapper {
+  max-width: 1100px !important;
+  margin: 0 auto 4rem !important;
+  padding: 2.5rem !important;
+  background: #f8fdff !important;
+  border: 1px solid rgba(97, 213, 236, 0.25) !important;
+  border-radius: 28px !important;
+  box-shadow: 0 4px 16px rgba(97, 213, 236, 0.12) !important;
+  font-family: Helvetica, Arial, sans-serif !important;
+}
+
+/* The actual 2-column row */
+.contact-wrapper .e-con-inner {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 2.5rem !important;
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+/* Both columns start clean */
+.contact-wrapper .ramita-form-wrapper,
+.contact-wrapper .contact-info-box {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* =========================================
+   LEFT COLUMN — FORM
+   ========================================= */
+
+.contact-wrapper .ramita-form-wrapper h2 {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  color: #000000 !important;
+  margin: 0 0 1.25rem !important;
+}
+
+/* =========================================
+   RIGHT COLUMN — INFO BOX
+   ========================================= */
+
+.contact-wrapper .contact-info-box {
+  background: #ffffff !important;
+  border-radius: 20px !important;
+  padding: 2rem 1.75rem !important;
+  border: 1px solid rgba(97, 213, 236, 0.2) !important;
+  box-shadow: 0 2px 10px rgba(97, 213, 236, 0.08) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: 350px !important;
+}
+
+.contact-wrapper .contact-info-box h2 {
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  color: #000000 !important;
+  margin: 0 0 1.25rem !important;
+}
+
+.contact-wrapper .contact-reasons {
+  margin: 0 0 1.5rem !important;
+  padding: 0 !important;
+}
+
+.contact-wrapper .contact-reasons p {
+  font-size: 0.95rem !important;
+  color: #555555 !important;
+  line-height: 1.8 !important;
+  margin: 0 !important;
+}
+
+.contact-wrapper .contact-note {
+  border-top: 1px solid rgba(97, 213, 236, 0.25) !important;
+  padding-top: 1.25rem !important;
+  margin-top: -40px !important;
+}
+
+.contact-wrapper .contact-note p {
+  font-size: 0.9rem !important;
+  color: #555555 !important;
+  line-height: 1.5 !important;
+  margin: 0 !important;
+}
+
+/* =========================================
+   FORM FIELDS
+   ========================================= */
+
+.contact-form .wpforms-field-label {
+  font-size: 0.9rem !important;
+  font-weight: 600 !important;
+  color: #000000 !important;
+  margin-bottom: 0.4rem !important;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form input[type="number"],
+.contact-form textarea,
+.contact-form select {
+  width: 100% !important;
+  padding: 0.85rem 1.1rem !important;
+  border: 1px solid rgba(97, 213, 236, 0.35) !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 0.95rem !important;
+  color: #333333 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.contact-form select {
+  min-height: 54px !important;
+  padding-right: 3rem !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2361D5EC' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 1.25rem center !important;
+  background-size: 18px !important;
+  cursor: pointer !important;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: #61D5EC !important;
+  box-shadow: 0 0 0 3px rgba(97, 213, 236, 0.15) !important;
+}
+
+.contact-form textarea {
+  min-height: 140px !important;
+  resize: vertical !important;
+}
+
+.contact-form .wpforms-field {
+  padding: 0 0 1rem 0 !important;
+  margin: 0 !important;
+}
+
+.contact-form button[type="submit"],
+.contact-form .wpforms-submit {
+  background: #61D5EC !important;
+  color: #ffffff !important;
+  border: none !important;
+  border-radius: 12px !important;
+  padding: 0.9rem 2rem !important;
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  cursor: pointer !important;
+  width: 100% !important;
+  margin-top: 0.5rem !important;
+  transition: background 0.2s ease !important;
+}
+
+.contact-form button[type="submit"]:hover,
+.contact-form .wpforms-submit:hover {
+  background: #0891b2 !important;
+}
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 1024px) {
+  .contact-wrapper {
+    padding: 2rem !important;
+  }
+  .contact-wrapper .e-con-inner {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .contact-wrapper {
+    padding: 1.5rem 1.25rem !important;
+    border-radius: 20px !important;
+  }
+  .contact-wrapper .contact-info-box {
+    padding: 1.5rem 1.25rem !important;
+  }
+}
+
+.contact-wrapper .ramita-form-wrapper h3 {
+  margin-bottom: 0.75rem !important;
+}
+.contact-form .wpforms-submit-container {
+  border-top: 1px solid rgba(97, 213, 236, 0.2);
+  padding-top: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.contact-wrapper .contact-reasons p{
+    font-size: 1rem !important;
+    line-height: 1.9rem !important;
+}
+.contact-wrapper .contact-note p{
+    font-size: 0.85rem !important;
+}
+
+div.wpforms-container-full .wpforms-confirmation-container-full {
+  background: #ecfeff !important;
+  border-left: 4px solid #61D5EC !important;
+  padding: 1.5rem !important;
+  font-size: 1rem !important;
+  border-radius: 12px !important;
+}/* End custom CSS */
+/* Start custom CSS for google_maps, class: .elementor-element-b0efd33 */.elementor-widget-google_maps iframe {
+  border-radius: 20px !important;
+  box-shadow: 0 4px 16px rgba(97, 213, 236, 0.15);
+  filter: grayscale(20%);
+  height: 350px !important;
+}/* End custom CSS */
