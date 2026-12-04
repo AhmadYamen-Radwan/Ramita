@@ -1,8 +1,0 @@
-{
-    "name": "ahmadyamen-radwan/ramita",
-    "description": "Latakia Tourism Agency",
-    "type": "project",
-    "require": {
-        "php": ">=8.0"
-    }
-}
