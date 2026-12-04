@@ -1,6 +1,6 @@
 # Ramita
 
-Ramita is a PHP-based tourism agency website for discovering and exploring Latakia, Syria.
+Ramita is a WordPress tourism agency website for discovering and exploring Latakia, Syria.
 
 ## About
 
